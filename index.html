@@ -356,8 +356,8 @@ ul{ padding:0; list-style:none; }
         <div>
           <h1 class="cover__title">Gente <span class="cover__title-brand">e Gestão</span></h1>
           <div class="cover__pills" id="coverPills">
-            <button class="pill-preview" onclick="goTo(6)">ENTREGAS</button>
-            <button class="pill-preview" onclick="goTo(11)">IMPACTO</button>
+            <button class="pill-preview" onclick="goTo(7)">ENTREGAS</button>
+            <button class="pill-preview" onclick="goTo(12)">IMPACTO</button>
             <button class="pill-preview" onclick="goTo(2)">DESENVOLVIMENTO</button>
             <button class="pill-preview" onclick="goTo(5)">ESTRATÉGIA</button>
           </div>
@@ -377,14 +377,15 @@ ul{ padding:0; list-style:none; }
           <div class="agenda-item" onclick="goTo(5)"><span class="agenda-item__num">03</span><span class="agenda-item__label">Matriz de Competências</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
         </div>
         <div class="agenda-col">
-          <div class="agenda-item" onclick="goTo(6)"><span class="agenda-item__num">04</span><span class="agenda-item__label">Atração e seleção</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
-          <div class="agenda-item" onclick="goTo(7)"><span class="agenda-item__num">05</span><span class="agenda-item__label">Eficiência operacional</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
-          <div class="agenda-item" onclick="goTo(8)"><span class="agenda-item__num">06</span><span class="agenda-item__label">Benefícios e renegociações</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(6)"><span class="agenda-item__num">04</span><span class="agenda-item__label">Turnover e SLA de vagas</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(7)"><span class="agenda-item__num">05</span><span class="agenda-item__label">Atração e seleção</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(8)"><span class="agenda-item__num">06</span><span class="agenda-item__label">Eficiência operacional</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(9)"><span class="agenda-item__num">07</span><span class="agenda-item__label">Benefícios e renegociações</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
         </div>
         <div class="agenda-col">
-          <div class="agenda-item" onclick="goTo(9)"><span class="agenda-item__num">07</span><span class="agenda-item__label">Parcerias de bem-estar</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
-          <div class="agenda-item" onclick="goTo(10)"><span class="agenda-item__num">08</span><span class="agenda-item__label">Evolução no Glassdoor</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
-          <div class="agenda-item" onclick="goTo(11)"><span class="agenda-item__num">09</span><span class="agenda-item__label">Impacto financeiro</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(10)"><span class="agenda-item__num">08</span><span class="agenda-item__label">Parcerias de bem-estar</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(11)"><span class="agenda-item__num">09</span><span class="agenda-item__label">Evolução no Glassdoor</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
+          <div class="agenda-item" onclick="goTo(12)"><span class="agenda-item__num">10</span><span class="agenda-item__label">Impacto financeiro</span><svg class="agenda-item__arrow" data-lucide="arrow-right"></svg></div>
         </div>
       </div>
     </div>
@@ -538,10 +539,30 @@ ul{ padding:0; list-style:none; }
     </div>
   </section>
 
-  <!-- 6 · ATRAÇÃO E SELEÇÃO -->
+  <!-- 6 · TURNOVER E SLA DE VAGAS -->
+  <section class="slide" style="justify-content:center;">
+    <div class="slide__inner">
+      <span class="tag"><svg data-lucide="activity" style="width:12px;height:12px"></svg>04 · Turnover e SLA de vagas</span>
+      <h2 class="title">Indicadores dentro da meta do semestre</h2>
+      <div class="grid-2">
+        <div class="card stat-row--big" style="display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:10px; padding:var(--space-4);">
+          <div class="kpi-card__icon" style="width:48px; height:48px;"><svg data-lucide="users" style="width:24px;height:24px;"></svg></div>
+          <div class="stat-row"><span class="stat-row__value">3,1%</span><span class="stat-row__unit">turnover no período</span></div>
+          <span class="badge-reduction"><svg data-lucide="check" style="width:14px;height:14px"></svg>Dentro da meta estipulada</span>
+        </div>
+        <div class="card stat-row--big" style="display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:10px; padding:var(--space-4);">
+          <div class="kpi-card__icon" style="width:48px; height:48px;"><svg data-lucide="clock" style="width:24px;height:24px;"></svg></div>
+          <div class="stat-row"><span class="stat-row__value">20 dias</span><span class="stat-row__unit">SLA médio de preenchimento de vagas</span></div>
+          <span class="badge-reduction"><svg data-lucide="check" style="width:14px;height:14px"></svg>Dentro da meta estipulada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · ATRAÇÃO E SELEÇÃO -->
   <section class="slide">
     <div class="slide__inner">
-      <span class="tag"><svg data-lucide="search" style="width:12px;height:12px"></svg>04 · Atração e seleção</span>
+      <span class="tag"><svg data-lucide="search" style="width:12px;height:12px"></svg>05 · Atração e seleção</span>
       <div class="matrix-hero">
         <div>
           <h2 class="matrix-title" style="font-size:2.6rem;"><span>Quickin como</span><span class="brand">ferramenta oficial</span></h2>
@@ -575,10 +596,10 @@ ul{ padding:0; list-style:none; }
     </div>
   </section>
 
-  <!-- 7 · EFICIÊNCIA OPERACIONAL: FACTORIAL > DISTRITO WORLD -->
+  <!-- 8 · EFICIÊNCIA OPERACIONAL: FACTORIAL > DISTRITO WORLD -->
   <section class="slide" style="justify-content:center;">
     <div class="slide__inner">
-      <span class="tag"><svg data-lucide="zap" style="width:12px;height:12px"></svg>05 · Eficiência operacional</span>
+      <span class="tag"><svg data-lucide="zap" style="width:12px;height:12px"></svg>06 · Eficiência operacional</span>
       <h2 class="title">De ferramenta paga à plataforma própria</h2>
       <p class="sub" style="max-width:none;">Acreditamos que a experiência das pessoas colaboradoras deve evoluir na mesma velocidade da inovação. O Distrito World nasceu para conectar pessoas, informações e processos em um único ambiente, promovendo mais autonomia, eficiência e uma experiência moderna para os Distriters.</p>
 
@@ -586,30 +607,40 @@ ul{ padding:0; list-style:none; }
         <div style="text-align:center;">
           <span class="badge-neutral" style="margin-bottom:8px;">Antes</span>
           <div style="font-size:var(--text-lg); font-weight:var(--weight-bold);">Factorial</div>
-          <div class="footnote">Plataforma de mercado, paga</div>
+          <div class="footnote">R$ 3.500/mês · plataforma de mercado, paga</div>
         </div>
         <svg data-lucide="arrow-right" style="width:26px;height:26px;color:var(--color-brand); flex-shrink:0;"></svg>
         <div style="text-align:center;">
           <span class="badge-reduction" style="margin-bottom:8px;">Agora</span>
           <div style="font-size:var(--text-lg); font-weight:var(--weight-bold);">Distrito World</div>
-          <div class="footnote">Plataforma própria, construída internamente com IA</div>
+          <div class="footnote">R$ 500/mês · plataforma própria, construída internamente com IA</div>
         </div>
       </div>
 
-      <div class="card" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:var(--space-3);">
-        <div>
-          <div class="info-card__head" style="margin-bottom:6px;"><svg data-lucide="piggy-bank"></svg><span class="info-card__title">Economia anual</span></div>
-          <p class="info-card__body">R$ 3.500 por mês que deixaram de ser pagos à Factorial, substituída pelo Distrito World.</p>
+      <div class="card" style="display:flex; flex-direction:column; gap:var(--space-3);">
+        <div class="info-card__head" style="margin-bottom:0;"><svg data-lucide="piggy-bank"></svg><span class="info-card__title">Economia anual</span></div>
+        <p class="info-card__body" style="margin:0;">A Factorial custava R$ 3.500/mês (R$ 42 mil/ano). Substituída pelo Distrito World, que custa R$ 500/mês (R$ 6 mil/ano).</p>
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:var(--space-3); padding-top:4px;">
+          <div style="display:flex; gap:var(--space-4);">
+            <div>
+              <div class="footnote" style="margin-bottom:2px;">Factorial (12 meses)</div>
+              <div style="font-size:var(--text-lg); font-weight:var(--weight-bold);">R$ 42 mil</div>
+            </div>
+            <div>
+              <div class="footnote" style="margin-bottom:2px;">Distrito World (12 meses)</div>
+              <div style="font-size:var(--text-lg); font-weight:var(--weight-bold);">R$ 6 mil</div>
+            </div>
+          </div>
+          <div class="stat-row"><span class="stat-row__value" style="color:var(--color-brand);">R$ 36 mil</span><span class="stat-row__unit">Economia anual</span></div>
         </div>
-        <div class="stat-row"><span class="stat-row__value">R$ 42 mil</span><span class="stat-row__unit">12 meses</span></div>
       </div>
     </div>
   </section>
 
-  <!-- 8 · BENEFÍCIOS: RENEGOCIAÇÃO -->
+  <!-- 9 · BENEFÍCIOS: RENEGOCIAÇÃO -->
   <section class="slide">
     <div class="slide__inner">
-      <span class="tag"><svg data-lucide="shield-check" style="width:12px;height:12px"></svg>06 · Benefícios e renegociações</span>
+      <span class="tag"><svg data-lucide="shield-check" style="width:12px;height:12px"></svg>07 · Benefícios e renegociações</span>
       <h2 class="title">Renegociação de benefícios e ajuste de VR</h2>
       <p class="sub">Resultado das negociações com as operadoras de saúde e melhoria no vale-refeição.</p>
       <div class="grid-2">
@@ -656,10 +687,10 @@ ul{ padding:0; list-style:none; }
     </div>
   </section>
 
-  <!-- 9 · PARCERIAS DE BEM-ESTAR -->
+  <!-- 10 · PARCERIAS DE BEM-ESTAR -->
   <section class="slide" style="justify-content:center;">
     <div class="slide__inner">
-      <span class="tag"><svg data-lucide="heart-handshake" style="width:12px;height:12px"></svg>07 · Parcerias de bem-estar</span>
+      <span class="tag"><svg data-lucide="heart-handshake" style="width:12px;height:12px"></svg>08 · Parcerias de bem-estar</span>
       <h2 class="title">Economia com parcerias de bem-estar</h2>
       <p class="sub" style="max-width:none; white-space:nowrap;">Parcerias negociadas para ampliar o pacote de benefícios sem aumentar o custo para a empresa.</p>
       <div class="benefit-grid" style="margin-bottom:var(--space-4);">
@@ -680,13 +711,13 @@ ul{ padding:0; list-style:none; }
           <p class="info-card__body">Serviços para pets.</p>
         </div>
         <div class="card info-card">
-          <div class="info-card__head"><svg data-lucide="heart-pulse"></svg><span class="info-card__title">Plano de saúde pet</span></div>
+          <div class="info-card__head"><svg data-lucide="heart-pulse"></svg><span class="info-card__title">Saúde Pet</span></div>
           <p class="info-card__body">Assistência veterinária.</p>
         </div>
       </div>
       <div class="total-card">
         <div>
-          <div class="total-card__label">Economia no semestre</div>
+          <div class="total-card__label">Economia em 6 meses</div>
           <div class="total-card__value">R$ 20.504</div>
         </div>
         <p class="total-card__desc">Somando as cinco parcerias de bem-estar negociadas pela área.</p>
@@ -694,10 +725,10 @@ ul{ padding:0; list-style:none; }
     </div>
   </section>
 
-  <!-- 10 · GLASSDOOR -->
+  <!-- 11 · GLASSDOOR -->
   <section class="slide">
     <div class="slide__inner">
-      <span class="tag"><svg data-lucide="star" style="width:12px;height:12px"></svg>08 · Evolução no Glassdoor</span>
+      <span class="tag"><svg data-lucide="star" style="width:12px;height:12px"></svg>09 · Evolução no Glassdoor</span>
       <h2 class="title">Evolução no Glassdoor</h2>
       <p class="sub" style="max-width:none; white-space:nowrap;">Acompanhamento mensal da nota e do percentual de recomendação da empresa no Glassdoor.</p>
       <div class="gd-hero">
@@ -764,10 +795,10 @@ ul{ padding:0; list-style:none; }
     </div>
   </section>
 
-  <!-- 11 · RESULTADOS FINANCEIROS -->
+  <!-- 12 · RESULTADOS FINANCEIROS -->
   <section class="slide" style="justify-content:center;">
     <div class="slide__inner">
-      <span class="tag"><svg data-lucide="trending-up" style="width:12px;height:12px"></svg>09 · Impacto financeiro</span>
+      <span class="tag"><svg data-lucide="trending-up" style="width:12px;height:12px"></svg>10 · Impacto financeiro</span>
       <h2 class="title">Impacto financeiro consolidado da área</h2>
       <p class="sub">Todas as economias apuradas no período, incluindo as renegociações de benefícios.</p>
 
@@ -789,7 +820,7 @@ ul{ padding:0; list-style:none; }
           <div class="fin-cat__bar"><span style="width:42%;"></span></div>
           <div class="fin-cat__hint">Ver detalhes <svg data-lucide="chevron-right"></svg></div>
         </button>
-        <button class="card fin-cat" onclick="openBreakdown('Benefícios', [['Parcerias de bem-estar','Semestre','R$ 20.504,00'],['Renegociação SulAmérica','12 meses (anual)','R$ 42.369,00'],['Renegociação Prudential','12 meses (anual)','R$ 176,76']], 'R$ 63.049,76')">
+        <button class="card fin-cat" onclick="openBreakdown('Benefícios', [['Parcerias de bem-estar','6 meses','R$ 20.504,00'],['Renegociação SulAmérica','12 meses (anual)','R$ 42.369,00'],['Renegociação Prudential','12 meses (anual)','R$ 176,76']], 'R$ 63.049,76')">
           <div class="fin-cat__label">Benefícios</div>
           <div class="fin-cat__value" data-fin-count="63049.76" data-fin-format="round">R$ 63.050</div>
           <div class="fin-cat__bar"><span style="width:26%;"></span></div>
